@@ -74,15 +74,21 @@
   .flame-glow { animation: glowPulse 3.6s ease-in-out infinite; }
 
   /* header */
-  .top { display: flex; align-items: center; gap: 9px; padding: 26px 0; }
+  .top { display: flex; align-items: center; gap: 9px; padding: 26px 24px; }
   .top .serif { font-size: 24px; }
 
   /* hero */
-  .hero { display: flex; align-items: center; justify-content: space-between; gap: 60px; padding: 40px 0 90px 0; }
+  .hero { display: flex; align-items: center; justify-content: space-between; gap: 60px; padding: 40px 24px 90px 24px; }
   .hero h1 { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6.4vw, 92px); line-height: 1.06; }
   .hero h1 .accent { display: block; font-style: italic; color: #B75E16; padding-left: 0.95em; }
   .hero .sub { font-size: 16.5px; line-height: 1.75; color: #6B635C; max-width: 470px; margin-top: 30px; }
   .freechip { background: #E4C77E; color: #2A0B11; font-weight: 700; padding: 2px 10px; border-radius: 7px; white-space: nowrap; }
+  .hero .ask { margin: 22px 0 0 0; max-width: 500px; padding: 4px 0 4px 20px; border-left: 3px solid #E27B1B; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(26px, 2.5vw, 34px); line-height: 1.22; }
+  .hero .ask b { font-weight: 600; color: #B75E16; }
+  .team { margin: 0; width: min(46%, 520px); flex-shrink: 0; position: relative; border-radius: 24px; overflow: hidden; border: 2px solid #CBA256; box-shadow: 0 22px 60px rgba(74,20,28,0.28); background: #2A0B11; }
+  .team img { display: block; width: 100%; height: auto; }
+  .team figcaption { padding: 13px 18px 14px 18px; text-align: center; font-size: 14px; color: #E9D9BC; }
+  .team figcaption b { display: inline-block; margin-right: 8px; padding: 2px 10px; border-radius: 7px; background: #E4C77E; color: #2A0B11; }
   .badge-block { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; margin-top: 28px; }
   .badge-block img { height: 66px; display: block; }
   .badge-note { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 2.5px; color: #6B635C; padding-left: 10px; }
@@ -153,14 +159,16 @@
     .wrap { padding: 0 32px; }
     /* MUST come after .wrap: the shorthand above wipes .cards-sec padding-bottom (same specificity, later source). */
     .cards-sec { padding: 0 32px 60px 32px; }
-    .hero { flex-direction: column; align-items: stretch; gap: 0; padding: 12px 0 60px 0; text-align: center; }
+    .hero { flex-direction: column; align-items: stretch; gap: 0; padding: 12px 32px 60px 32px; text-align: center; }
     .hero h1 { text-align: center; font-size: 44px; }
     .hero h1 .accent { padding-left: 0; }
     .hero .sub { margin: 26px auto 0 auto; text-align: center; font-size: 15px; max-width: 300px; }
     .badge-block { align-items: center; margin-top: 24px; }
     .badge-block img { height: 58px; }
     .badge-note { padding-left: 0; font-size: 9.5px; }
-    .hero-flame { display: none; }
+    .hero .ask { margin: 22px auto 0 auto; padding: 0; border-left: 0; font-size: 26px; max-width: 320px; }
+    .team { width: 100%; margin: 34px 0 0 0; border-radius: 18px; }
+    .team figcaption { font-size: 13px; }
     .car-track { gap: 14px; animation: carM 12s ease-in-out infinite; }
     @keyframes carM { 0%, 28% { transform: translateX(0); } 33%, 61% { transform: translateX(calc(56px - 100vw)); } 66%, 95% { transform: translateX(calc(112px - 200vw)); } 100% { transform: translateX(0); } }
     .card { width: calc((100vw - 84px) / 2); height: calc((100vw - 84px) / 2); border-radius: 14px; }
@@ -207,18 +215,16 @@
 <section class="wrap hero">
   <div>
     <h1>Aapki har<span class="accent">manokaamna</span>puri ho!</h1>
-    <p class="sub">Aapki Kundli report aur saral upaay, <span class="freechip">bilkul free</span>. Aur apne sawaal poochhiye Jyotim ki AI jyotishi team se.</p>
+    <p class="sub">Aapki Kundli report aur saral upaay, <span class="freechip">bilkul free</span></p>
+    <p class="ask">Aur apne sawaal poochhiye <b>Jyotim ki AI jyotishi team</b> se.</p>
     <div class="badge-block">
       <a href="https://play.google.com/store/apps/details?id=com.jyotim.app&amp;referrer=utm_source%3Djyotim_site%26utm_medium%3Dwebsite%26utm_content%3Dhero"><img src="/img/play_badge.png" alt="Get it on Google Play"></a>
     </div>
   </div>
-  <div class="hero-flame" aria-hidden="true">
-    <div class="flame-glow glow"></div>
-    <svg class="flame-body" width="190" height="253" viewBox="0 0 24 32" fill="none" style="position: relative;">
-      <path d="M12 2C10 8 5 12 5 19a7 7 0 0 0 14 0c0-4-2.2-6.5-4-9.5-.9 2.2-2.6 3.4-3 5.5C10.2 12.3 11.6 6.5 12 2Z" fill="#E27B1B"/>
-      <path d="M12 13c-1 2.4-3 4-3 6.8a3 3 0 0 0 6 0c0-2-1.4-3.6-2.4-5.4-.2.8-.5 1.4-.6 2C11.6 15.2 11.9 14 12 13Z" fill="#E4C77E"/>
-    </svg>
-  </div>
+  <figure class="team">
+    <img src="/img/ai-jyotishi-team.jpg" width="960" height="960" alt="Jyotim ki AI jyotishi team">
+    <figcaption><b>AI jyotishi team</b> shastron ke niyamon par bani</figcaption>
+  </figure>
 </section>
 
 <section class="wrap cards-sec">
