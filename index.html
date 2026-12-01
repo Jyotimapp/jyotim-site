@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google" content="notranslate">
 <meta name="color-scheme" content="only light">
-<title>Jyotim — Guided Puja, Mantra Jaap aur Kundli App</title>
-<meta name="description" content="Pandit ji ki awaaz mein 5-7 din ki guided puja, daily mantra jaap, paath aur shubh tithi. Kundli report aapke phone par hi banti hai. Android app.">
+<title>Jyotim: Free Kundli &amp; Upaay</title>
+<meta name="description" content="Aapki Kundli report aur saral upaay, bilkul free. Aur apne sawaal poochhiye Jyotim ki AI jyotishi team se. Android app.">
 <link rel="canonical" href="https://jyotim.com/">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <meta property="og:title" content="Aapki har manokaamna puri ho!">
-<meta property="og:description" content="Pandit ji ke saath guided puja, mantra jaap, paath, shubh tithi & more — All Free. Jyotim, jald Google Play par.">
+<meta property="og:description" content="Aapki Kundli report aur saral upaay, bilkul free. Aur apne sawaal poochhiye Jyotim ki AI jyotishi team se.">
 <meta property="og:url" content="https://jyotim.com/">
 <meta property="og:image" content="https://jyotim.com/img/favicon.png">
 <meta property="og:type" content="website">
@@ -42,7 +42,7 @@
       "name": "Jyotim",
       "operatingSystem": "Android",
       "applicationCategory": "LifestyleApplication",
-      "description": "Pandit ji ke saath guided puja, mantra jaap, paath, shubh tithi aur Kundli report — Hindu devotional app.",
+      "description": "Free Kundli report, saral upaay aur Jyotim ki AI jyotishi team se chat.",
       "url": "https://jyotim.com/",
       "publisher": { "@id": "https://jyotim.com/#org" }
     }
@@ -93,8 +93,8 @@
   .cards-sec { padding: 0 0 100px 0; }
   .cards-sec h2 { margin: 0 0 36px 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(33px, 3.4vw, 46px); }
   .car-window { overflow: hidden; width: 100%; }
-  .car-track { display: flex; gap: 22px; width: fit-content; animation: carD 9s ease-in-out infinite; }
-  @keyframes carD { 0% { transform: translateX(0); } 22% { transform: translateX(0); } 33% { transform: translateX(-421px); } 55% { transform: translateX(-421px); } 66% { transform: translateX(-842px); } 92% { transform: translateX(-842px); } 100% { transform: translateX(0); } }
+  .car-track { display: flex; gap: 22px; width: fit-content; animation: carD 12s ease-in-out infinite; }
+  @keyframes carD { 0%, 17% { transform: translateX(0); } 25%, 42% { transform: translateX(-421px); } 50%, 67% { transform: translateX(-842px); } 75%, 94% { transform: translateX(calc(min(100vw, 1240px) - 48px - 2504px)); } 100% { transform: translateX(0); } }
   .card { position: relative; border-radius: 18px; overflow: hidden; width: 399px; height: 399px; flex-shrink: 0; box-shadow: 0 6px 22px rgba(43,36,32,0.14); }
   .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   .card .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.62) 100%); }
@@ -162,7 +162,7 @@
     .badge-note { padding-left: 0; font-size: 9.5px; }
     .hero-flame { display: none; }
     .car-track { gap: 14px; animation: carM 12s ease-in-out infinite; }
-    @keyframes carM { 0% { transform: translateX(0); } 21% { transform: translateX(0); } 25% { transform: translateX(calc((56px - 100vw) / 2)); } 46% { transform: translateX(calc((56px - 100vw) / 2)); } 50% { transform: translateX(calc(56px - 100vw)); } 71% { transform: translateX(calc(56px - 100vw)); } 75% { transform: translateX(calc((168px - 300vw) / 2)); } 96% { transform: translateX(calc((168px - 300vw) / 2)); } 100% { transform: translateX(0); } }
+    @keyframes carM { 0%, 28% { transform: translateX(0); } 33%, 61% { transform: translateX(calc(56px - 100vw)); } 66%, 95% { transform: translateX(calc(112px - 200vw)); } 100% { transform: translateX(0); } }
     .card { width: calc((100vw - 84px) / 2); height: calc((100vw - 84px) / 2); border-radius: 14px; }
     .card .txt { left: 12px; right: 12px; bottom: 11px; gap: 1px; }
     .card .hi { font-size: 17.5px; line-height: 1.18; }
@@ -207,7 +207,7 @@
 <section class="wrap hero">
   <div>
     <h1>Aapki har<span class="accent">manokaamna</span>puri ho!</h1>
-    <p class="sub">Pandit ji ke saath guided puja, mantra jaap, paath, shubh tithi &amp; more — <span class="freechip">All Free</span></p>
+    <p class="sub">Aapki Kundli report aur saral upaay, <span class="freechip">bilkul free</span>. Aur apne sawaal poochhiye Jyotim ki AI jyotishi team se.</p>
     <div class="badge-block">
       <a href="https://play.google.com/store/apps/details?id=com.jyotim.app&amp;referrer=utm_source%3Djyotim_site%26utm_medium%3Dwebsite%26utm_content%3Dhero"><img src="/img/play_badge.png" alt="Get it on Google Play"></a>
     </div>
@@ -225,31 +225,31 @@
   <h2 class="serif">Har Manokaamna Ka Apna Raasta</h2>
   <div class="car-window">
     <div class="car-track">
-      <div class="card"><img src="/img/marriage.jpg" alt="Var ki Prapti"><div class="scrim"></div><div class="txt"><div class="hi">Var ki Prapti</div><div class="en">Get married</div></div></div>
-      <div class="card"><img src="/img/child.jpg" alt="Santaan ki Prapti"><div class="scrim"></div><div class="txt"><div class="hi">Santaan ki Prapti</div><div class="en">A child</div></div></div>
-      <div class="card"><img src="/img/career.jpg" alt="Naukri mein Samriddhi"><div class="scrim"></div><div class="txt"><div class="hi">Naukri mein Samriddhi</div><div class="en">Career growth</div></div></div>
-      <div class="card"><img src="/img/business.jpg" alt="Vyapar mein Vriddhi"><div class="scrim"></div><div class="txt"><div class="hi">Vyapar mein Vriddhi</div><div class="en">Business success</div></div></div>
-      <div class="card soon"><img src="/img/loan.jpg" alt="Karz se Mukti — loan paid"><span class="tag">JALD HI</span><div class="scrim"></div><div class="txt"><div class="hi">Karz se Mukti</div><div class="en">Freedom from loan</div></div></div>
+      <div class="card"><img src="/img/marriage.jpg" alt="Shaadi"><div class="scrim"></div><div class="txt"><div class="hi">Shaadi</div><div class="en">Get married</div></div></div>
+      <div class="card"><img src="/img/career.jpg" alt="Naukri"><div class="scrim"></div><div class="txt"><div class="hi">Naukri</div><div class="en">Career growth</div></div></div>
+      <div class="card"><img src="/img/business.jpg" alt="Business"><div class="scrim"></div><div class="txt"><div class="hi">Business</div><div class="en">Business growth</div></div></div>
+      <div class="card"><img src="/img/child.jpg" alt="Santaan"><div class="scrim"></div><div class="txt"><div class="hi">Santaan</div><div class="en">A child</div></div></div>
+      <div class="card"><img src="/img/milan.jpg" alt="Kundli Milan"><div class="scrim"></div><div class="txt"><div class="hi">Kundli Milan</div><div class="en">Match your Kundlis</div></div></div>
+      <div class="card"><img src="/img/love.jpg" alt="Love Life"><div class="scrim"></div><div class="txt"><div class="hi">Love Life</div><div class="en">Your relationship</div></div></div>
     </div>
   </div>
 </section>
 
 <section class="disha">
   <div class="wrap">
-    <h2>Apni bhakti ko <span class="accent">sahi disha</span> dijiye.</h2>
+    <h2>Apni Kundli se <span class="accent">sahi disha</span> paaiye.</h2>
     <div class="offer-grid">
-      <div class="offer"><div class="num">01</div><div class="t">Pandit ji ke saath divya pujan</div><div class="g">Guided puja.</div></div>
-      <div class="offer"><div class="num">02</div><div class="t">Har manokaamna ki shubh tithi aur uski sahi puja</div></div>
-      <div class="offer"><div class="num">03</div><div class="t">Shaktishali mantra uchharan</div><div class="g">Counter ke saath.</div></div>
-      <div class="offer"><div class="num">04</div><div class="t">Bhakti bhare paath</div><div class="g">Sri Suktam, Hanuman Chalisa, Vishnu Sahasranama aur bhi kai — saath mein padhiye.</div></div>
+      <div class="offer"><div class="num">01</div><div class="t">Free Kundli report</div></div>
+      <div class="offer"><div class="num">02</div><div class="t">Aapke dosh ke saral upaay</div></div>
+      <div class="offer"><div class="num">03</div><div class="t">AI Jyotishi team se chat</div></div>
+      <div class="offer"><div class="num">04</div><div class="t">Kundli Milan aur Love Life</div></div>
     </div>
     <div class="offer-list">
-      <div class="oli"><span class="num">01</span><div class="t">Pandit ji ke saath divya pujan <span class="g">— Guided puja</span></div></div>
-      <div class="oli"><span class="num">02</span><div class="t">Har manokaamna ki shubh tithi aur uski sahi puja</div></div>
-      <div class="oli"><span class="num">03</span><div class="t">Shaktishali mantra uchharan <span class="g">— counter ke saath</span></div></div>
-      <div class="oli"><span class="num">04</span><div class="t">Bhakti bhare paath <span class="g">— Sri Suktam, Hanuman Chalisa, Vishnu Sahasranama aur bhi kai</span></div></div>
+      <div class="oli"><span class="num">01</span><div class="t">Free Kundli report</div></div>
+      <div class="oli"><span class="num">02</span><div class="t">Aapke dosh ke saral upaay</div></div>
+      <div class="oli"><span class="num">03</span><div class="t">AI Jyotishi team se chat</div></div>
+      <div class="oli"><span class="num">04</span><div class="t">Kundli Milan aur Love Life</div></div>
     </div>
-    <span class="freepill">Yeh Sab Free Hai</span>
   </div>
 </section>
 
@@ -264,7 +264,7 @@
           <div class="dob d4">YYYY</div>
         </div>
         <h2><span class="accent">Get detailed Kundli report.</span></h2>
-        <p class="body">Aapki kundli mein 9 mukhya dosh aur uski apni kamzoriyan — dono check hoti hain. Har finding ke liye ek upaay plan milta hai — mantra jaap, paath, puja aur daan punya vidhi, app mein guided. Saath hi prasad ki seva bhi.</p>
+        <p class="body">Aapki kundli mein 9 mukhya dosh aur uski apni kamzoriyan — dono check hoti hain. Har finding ke liye ek upaay plan milta hai — mantra jaap, paath, puja aur daan punya vidhi, app mein guided.</p>
         <div class="badge-row">
           <a href="https://play.google.com/store/apps/details?id=com.jyotim.app&amp;referrer=utm_source%3Djyotim_site%26utm_medium%3Dwebsite%26utm_content%3Dkundli"><img src="/img/play_badge.png" alt="Get it on Google Play"></a>
           <span class="dign">Hum disha dikhate hain — phal Bhagwan ke haath.</span>
@@ -273,9 +273,9 @@
       <div class="plan">
         <div class="ov">UPAAY PLAN</div>
         <div class="tt">Vyapar Kundli aur Upaay</div>
-        <div class="prow"><div class="n">1</div><div class="c"><div class="pt">Maha Mrityunjaya jaap</div><div class="pm">Har Roz &middot; 108 Jaap &middot; 6 Week</div></div><span class="ar">&rsaquo;</span></div>
-        <div class="prow"><div class="n">2</div><div class="c"><div class="pt">Vishnu Sahasranama Paath</div><div class="pm">Har Budhvar &middot; 20 min &middot; 6 Week</div></div><span class="ar">&rsaquo;</span></div>
-        <div class="prow"><div class="n">3</div><div class="c"><div class="pt">Maa Lakshmi &amp; Kuber Maharaj puja</div><div class="pm">Har Roz &middot; 5 Din &middot; 10-15 min</div></div><span class="ar">&rsaquo;</span></div>
+        <div class="prow"><div class="n">1</div><div class="c"><div class="pt">Maha Mrityunjaya jaap</div><div class="pm">21 jaap &middot; Har roz &middot; 7 din</div></div><span class="ar">&rsaquo;</span></div>
+        <div class="prow"><div class="n">2</div><div class="c"><div class="pt">Vishnu Sahasranama Paath</div><div class="pm">Har roz &middot; 20 min &middot; 7 din</div></div><span class="ar">&rsaquo;</span></div>
+        <div class="prow"><div class="n">3</div><div class="c"><div class="pt">Maa Lakshmi &amp; Kuber Maharaj puja</div><div class="pm">Har roz &middot; 5 din &middot; 10-15 min</div></div><span class="ar">&rsaquo;</span></div>
         <div class="prow"><div class="n">4</div><div class="c"><div class="pt">Daan punya vidhi</div><div class="pm">Shanivar &middot; Til daan</div></div><span class="ar">&rsaquo;</span></div>
       </div>
     </div>
